@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0b0b0f?style=for-the-badge&logo=googlechrome&logoColor=F0A243)](https://YOUR-SITE.com)
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=for-the-badge&color=F0A243&label=VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=PravinNarwade&style=for-the-badge&color=F0A243&label=VIEWS)
 
 </div>
 
@@ -93,10 +93,10 @@ _Pin your best 4 to 6 repositories on your profile to match._
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&bg_color=0b0b0f&title_color=F0A243&icon_color=F0A243&text_color=c9d1d9" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&bg_color=0b0b0f&title_color=F0A243&text_color=c9d1d9" alt="top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=PravinNarwade&show_icons=true&hide_border=true&bg_color=0b0b0f&title_color=F0A243&icon_color=F0A243&text_color=c9d1d9" alt="stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PravinNarwade&layout=compact&hide_border=true&bg_color=0b0b0f&title_color=F0A243&text_color=c9d1d9" alt="top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&hide_border=true&background=0b0b0f&ring=F0A243&fire=F0A243&currStreakLabel=F0A243&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=PravinNarwade&hide_border=true&background=0b0b0f&ring=F0A243&fire=F0A243&currStreakLabel=F0A243&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="streak"/>
 
 </div>
 
